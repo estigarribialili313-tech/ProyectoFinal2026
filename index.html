@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consesionaria Automax</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!--encabezado -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">
+                <img src="img/chevrolet.png" alt="logo chevrolet">
+                chevrosur
+            </h1>
+        <nav class="nav">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#vehiculos">Vehiculos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+
+            </ul>
+        </nav>
+        </div>
+    </header>
+    <main>
+
+    <section class="hero" id="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="video/PPF.mp4" type="video/mp4">
+            tu navegador no soporta video html5.
+        </video>
+
+        <div class="hero-content">
+            <h2>tu proximo chevrolet te espera</h2>
+            <a href="vehiculos.html" class="btn">ver modelos</a>
+        </div>
+    </section>
+
+<section class="chevrolet-section" id="servivios">
+    <h2 class="section-title">servicios</h2>
+    <div class="cards-container">
+        <!-- card 1 -->
+        <div class="card">
+            <img src="https://placehold.co/600x400" alt="Pick Ups">
+
+            <div class="cards-content">
+                <h3>Somos Pick Ups</h3>
+                <p>Descubre las Pick-Ups y todo su poder.</p>
+                <a href="#">Conoce mas →</a>
+            </div>
+        </div>
+        <!-- card 2 -->
+        <div class="card">
+            <img src="https://placehold.co/600x400" alt="OnStar">
+            <div class="card-content">
+                <h3>Tecnologia OnStar</h3>
+                <p>Hecha para mantenerte conectado y protegido</p>
+                <a href="#">Conoce mas →</a>
+
+            </div>
+        </div>
+
+        <!-- car 3 -->
+         <div class="card">
+            <img src="https://placehold.co/600x400" alt="Ventas Corporativas">
+            <div class="card-content">
+                <h3>Ventas corporativas</h3>
+                <p>Mantene tu flota simpre en el mas alto nivel</p>
+                <a href="#">Conoce mas →</a>
+
+            </div>
+        </div>
+
+        <!-- car 4 -->
+         <div class="card">
+            <img src="https://placehold.co/600x400" alt="Financiacion">
+            <div class="card-content">
+                <h3>Financiacion GPAT</h3>
+                <p>Las mejores opciones de Financiacion estan aca</p>
+                <a href="#">Conoce mas →</a>
+
+            </div>
+        </div>
+
+    </div>
+
+</section> 
+
+<!-- SECCIÓN PRODUCTOS + CARRITO -->
+<section class="productos-section" id="productos">
+    <h2 class="section-title">Accesorios para tu auto</h2>
+
+    <div class="tienda-container">
+
+        <!-- Lista de productos disponibles -->
+        <div class="productos-lista">
+            <h3>Productos disponibles</h3>
+            <ul id="lista-productos">
+                <!-- Los productos se cargan desde JavaScript -->
+            </ul>
+        </div>
+
+        <!-- Carrito -->
+        <aside class="carrito-box">
+            <h3>🛒 Tu carrito (<span id="cantidad-carrito">0</span>)</h3>
+
+            <ul id="items-carrito">
+                <!-- Los items del carrito se cargan desde JavaScript -->
+            </ul>
+
+            <div class="carrito-total">
+                <span>Total:</span>
+                <strong id="total-carrito">$0</strong>
+            </div>
+
+            <div class="carrito-acciones">
+                <button id="btn-vaciar" class="btn-secundario">Vaciar</button>
+                <button id="btn-pagar" class="btn">Pagar</button>
+            </div>
+
+            <p class="carrito-nota">* El pago es una demostración, no se procesa ningún cobro real.</p>
+        </aside>
+
+    </div>
+</section>
+
+
+<section class="resenias-section" id="resenias-section">
+    <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+    <div class="resenias-container">
+        
+        <!-- reseña 1 -->
+        <div class="resenia-card">
+            <p class="resenia-text">
+                "Exelente atencion desde el primer dia. Me ayudaron a elegir el modelo ideal"
+            </p>
+            <div class="resenia-author">
+                <img src="https://placehold.co/80x80" alt="Cliente 1"> 
+                <div>
+                    <h4>Lionel Messi</h4>
+                    <span>Cliente desde 2023</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- reseña 2 -->
+        <div class="resenia-card">
+            <p class="resenia-text">
+                "La financiacion fue super clara y rapida. Muy recomendables."
+            </p>
+            <div class="resenia-author">
+                <img src="https://placehold.co/80x80" alt="Cliente 2"> 
+                <div>
+                    <h4>Leonel Scaloni</h4>
+                    <span>Compro tracker</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- reseña 3 -->
+        <div class="resenia-card">
+            <p class="resenia-text">
+                "Servicio post-venta impecable. Siempre responden."
+            </p>
+            <div class="resenia-author">
+                <img src="https://placehold.co/80x80" alt="Cliente 3"> 
+                <div>
+                    <h4>Julian Alvarez</h4>
+                    <span>Cliente corporativo</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contacto-section" id="contacto">
+    <h2 class="section-title">contacto</h2>
+    <div class="contacto-container">
+        <div class="contacto-info">
+            <h3>Visita nuestra sucursal</h3>
+            <p>Av Hipolito Hirigoyen 1234</p>
+            <p>📞+54 11 4567-8900</p>
+            <p>ventas@chevrosur.com</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.018280197969!2d-58.38417712427235!3d-34.60369925749729!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4aa9f0a6da5edb%3A0x11bead4e234e558b!2sObelisco!5e0!3m2!1ses-419!2sar!4v1777371559712!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <!-- formulario -->
+        <div class="contacto-form">
+            <h3>Escribinos</h3>
+            <form>
+                <input type="text" placeholder="Nombre" required>
+
+                <input type="email" placeholder="Email" required>
+
+                <input type="tel" placeholder="Telefono">
+
+                <textarea placeholder="Mensaje" required></textarea>
+
+                <button type="submit" class="btn">
+                    Enviar mensaje
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- columna 1 -->
+        <div class="footer-box">
+            <h3>chevrosur</h3>
+            <p>
+                Concesionaria oficial chevrolet.
+                Mas de 20 años brindando confianza y calidad.
+            </p>
+        </div>
+
+        <!-- columna 2 -->
+        <div class="footer-box">
+            <h3>Enlaces</h3>
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#vehiculos.html">Vehiculos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#resenias-section">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+
+        <!-- columna 3-->
+        <div class="footer-box">
+            <h3>Contactoo</h3>
+            <p>Avenida Hipolito Irigoyen 1234</p>
+            <p>📞 +54 11 4567-8900</p>
+            <p>ventas@chevrosur.com</p>
+        </div>
+
+        <!-- columna 4-->
+        <div class="footer-box">
+            <h3>Seguinos</h3>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">youtube</a>
+                <a href="#">Linkedin</a>
+            </div>
+        </div>
+    </div>   
+
+        <!-- footer -->
+        <div class=" footer-bottom">
+            <p>
+                © 2026 ChevroSur | Todos los derechos reservados
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/carrito.js"></script>
+
+    
+</body>
+</html>
